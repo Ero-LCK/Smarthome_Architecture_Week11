@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Reflection.Metadata.Ecma335;
 using System.Text;
 
 namespace SmartHomeController
@@ -55,5 +56,13 @@ namespace SmartHomeController
         {
             Console.WriteLine($"Device ID: {DeviceID}, Name: {DeviceName}, Status: {(Status ? "ON" : "OFF")}");
         }
+
+        public virtual string ToCsv()
+        {
+            return $"{DeviceID},{DeviceName},{Status}";
+        }
+
+        
+
     }
 }
