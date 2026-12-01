@@ -31,7 +31,7 @@ namespace SmartHomeController
 
             foreach (string line in lines)
             {
-               
+
                 devices.Add(FromCsv(line));
 
             }
@@ -42,7 +42,7 @@ namespace SmartHomeController
         private SmartDevice FromCsv(string line)
         {
             string[] parts = line.Split(',');
-            
+
             // Split line by comma into relevant variables
             string type = parts[0];
             int id = int.Parse(parts[1]);
@@ -70,11 +70,5 @@ namespace SmartHomeController
                     throw new ArgumentException("Unknown device type: " + type);
             }
         }
-
-
-
-
-    }
-    }
-
+    } 
 }
